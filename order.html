@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mamma Mia - Order Form</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <a class="navbar-brand" href="#">🍝 Mamma Mia</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="order.html">Order Now</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container mt-5">
+        <h2 class="text-center">Mamma Mia Food Ordering System</h2>
+        <div class="row">
+            <!-- Menu Section -->
+            <div class="col-md-6">
+                <h4>Menu:</h4>
+                <form id="order-form">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="carbonara">
+                        <label class="form-check-label" for="carbonara">Spaghetti Carbonara - ₱70.00</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="garlic">
+                        <label class="form-check-label" for="garlic">Garlic Bread - ₱10.00</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="salad">
+                        <label class="form-check-label" for="salad">Caesar Salad - ₱65.00</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="icedtea">
+                        <label class="form-check-label" for="icedtea">Iced Tea - ₱10.00</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="sparkling">
+                        <label class="form-check-label" for="sparkling">Sparkling Water - ₱25.00</label>
+                    </div>
+            </div>
+
+            <!-- Customer Info -->
+            <div class="col-md-6">
+                <h4>Customer Details:</h4>
+                <input type="text" id="name" class="form-control mb-2" placeholder="Customer Name">
+                <input type="text" id="address" class="form-control mb-2" placeholder="Address">
+                <input type="text" id="contact" class="form-control mb-2" placeholder="Contact Number">
+                <button type="button" class="btn btn-danger mt-3" pys-onClick="calculate_order">Create Order</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <h5>Order Summary:</h5>
+            <div id="order-summary" class="border p-3 bg-light"></div>
+        </div>
+
+        <a href="index.html" class="btn btn-warning mt-3">⬅ Back to Home</a>
+    </section>
+
+    <!-- Link to Python logic -->
+    <py-script src="main.py"></py-script>
+</body>
+</html>
+
